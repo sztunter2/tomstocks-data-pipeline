@@ -1,0 +1,59 @@
+{
+    "general": {
+        "atr_len": 14,
+        "illiq_window": 60,
+        "weird_z": 3.0,
+        "warmup_bars": 300
+    },
+    "szczyty_dna": {
+        "corr_min_bars": 3,
+        "corr_min_retrace": 0.30,
+        "skip_ambiguous": true,
+        "amp_min_ratio": 0.35,
+        "amp_max_ratio": 3.0,
+        "t2_max_wait": 20,
+        "t2_min_retrace": 0.30,
+        "sl_buffer": 0.005,
+        "max_sl_pct": 0.20,
+        "legs": ["SD_T1", "SD_T2", "SD_CONT"],
+        "exit": {
+            "sl_on_close": true,
+            "trail_structural": true,
+            "structural_buffer": 0.005,
+            "defer_weird": true,
+            "tp1_rr": null,
+            "tp1_frac": 0.5,
+            "max_hold": null
+        }
+    },
+    "strefy_popytu": {
+        "vp_window": 250,
+        "vp_bins": 100,
+        "vp_smooth_sigma": 2.0,
+        "vp_zone_frac": 0.7,
+        "vp_min_prominence": 0.10,
+        "vp_max_zone_width": 0.025,
+        "vp_recalc_every": 5,
+        "neg_buffer": 0.01,
+        "max_dip_bars": 30,
+        "supply_filter": true,
+        "supply_clear_pct": 0.05,
+        "supply_active_bars": 60,
+        "tp_pivot_n": 3,
+        "tp_lookback": 250,
+        "min_tp_pct": 0.02,
+        "rr_min": 1.5,
+        "exit": {
+            "sl_on_close": false,
+            "be_after_atr": 1.0,
+            "trail_atr": 1.0,
+            "defer_weird": true,
+            "max_hold": 30
+        }
+    },
+    "portfolio": {
+        "cost_pct": 0.5,
+        "SD":  {"sizing": "risk",  "risk_pct": 1.0, "max_position_pct": 25.0, "max_open": 7},
+        "SP":  {"sizing": "fixed", "position_pct": 10.0, "max_open": 10}
+    }
+}

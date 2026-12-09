@@ -1,0 +1,18 @@
+# Pinned to the versions the pipeline runs with (Python 3.13). Upgrade on purpose, one at a time, and run
+# scripts/run_all.bat by hand afterwards. yfinance is the one that needs it now and then: when Yahoo changes
+# something and downloads start failing, `pip install -U yfinance`, test, then update the pin here.
+yfinance==1.1.0
+curl_cffi==0.13.0   # yfinance's HTTP client; the two have to match
+pandas==2.3.3
+numpy==2.2.6
+pandas_ta==0.4.71b0
+tqdm==4.67.3
+pandas-market-calendars==5.3.0
+pytz==2025.2
+anywidget==0.11.0   # live plotly chart (drawings) in signal_game2.ipynb
+
+# TA-Lib requires the C library installed first:
+#   Linux:  see scripts/download_all.sh header comments
+#   Windows: download wheel from https://github.com/cgohlke/talib-build/releases
+TA-Lib==0.6.8
+psutil==7.2.2   # find_data.py on non-Windows: fewer workers when memory is short

@@ -1,0 +1,57 @@
+{
+    "data": {
+        "interval": "1week",
+        "week_start": "MON",
+        "vol_enabled": true,
+        "vol_ratio_window": 20,
+        "vol_ratio_threshold": 0.8,
+        "cmo_enabled": true,
+        "cmo_len": 8,
+        "cmo_thres": -35,
+        "cmo_thres_prev": -50,
+        "rsi_oversold_threshold": 30,
+        "rsi_overbought_threshold": 70,
+        "bear_rsi_min": 60,
+        "_downtrend_method": "How DOWNTREND_SHORT ('the stock just fell') is measured, see core/sygnaly.py and dziennik note 17: cmo | drop_atr | rsi2 | xs_rank | excess | none",
+        "downtrend_method": "none",
+        "downtrend_drop_atr": -2.0,
+        "downtrend_rsi2": 10,
+        "downtrend_xs_rank": 0.10,
+        "downtrend_excess_pct": -5.0
+    },
+    "signals": {
+        "pattern_cols": ["hammer", "inverted_hammer", "engulfing_bull", "piercing_line"],
+        "require_vol_confirmation": true,
+        "require_cmo_confirmation": true,
+        "entry_offset": 0
+    },
+    "entries": {
+        "atr_period": 20,
+        "atr_factor": 3.0,
+        "max_setup_hold_bars": 15,
+        "buy_on_close": false
+    },
+    "strength": {
+        "_comment": "Signal strength 1-5 (dziennik note 18, v1): leader = 12-1 month momentum in the top leader_top of its market; days to the next earnings report",
+        "version": "v1",
+        "leader_top": 0.20,
+        "report_safe_days": 30,
+        "report_risky_days": 7,
+        "ranked_areas": ["sp500", "europe", "poland"],
+        "max_weekly_monthly": 4,
+        "min_dv20": {"sp500": 2000000, "poland": 500000, "crypto": 1000000}
+    },
+    "strength_v2": {
+        "_comment": "Strength v2 (dziennik note 19): points from the picked criteria, thresholds from scripts/calibrate_strength.py (target per day on S&P 500 daily: 5 -> 1, 4 -> 2, 3 -> 5; weekly / monthly the same share of their signals, in by_interval). A ladder: t5 >= t4 >= t3, a missed gate only caps the level, so 3 stars stay more common than 4. enabled false = v1 (\"strength\" block).",
+        "enabled": true,
+        "version": "v2",
+        "bull": {"t5": 11, "t4": 10, "t3": 10, "t2": 1},
+        "bear": {"t5": 9, "t4": 9, "t3": 9, "t2": 1},
+        "min_price": {"sp500": 3.0},
+        "min_dv20": {"sp500": 2000000, "poland": 500000, "crypto": 1000000},
+        "by_interval": {"1M": {"bear": {"t5": 11, "t4": 11, "t3": 10, "t2": 1}, "bull": {"t5": 11, "t4": 11, "t3": 8, "t2": 1}}, "1w": {"bear": {"t5": 12, "t4": 12, "t3": 10, "t2": 1}, "bull": {"t5": 13, "t4": 13, "t3": 11, "t2": 1}}}
+    },
+    "output": {
+        "tail_rows": 500
+    }
+}

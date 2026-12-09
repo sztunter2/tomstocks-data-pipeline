@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+all_data/
+data_*/
+fundamentals/
+fundamentals_history/
+market/
+game_results/
+_push_repo/
+scripts/*.log
+scripts/logs/
+tracking/

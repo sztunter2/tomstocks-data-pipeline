@@ -1,0 +1,156 @@
+{
+ "europe/1COV.DE": {
+  "fail_days": 4,
+  "first_fail": "2026-12-03",
+  "last_check": "2026-12-08",
+  "last_fail": "2026-12-08",
+  "quarantined": null
+ },
+ "europe/BEZ.L": {
+  "fail_days": 2,
+  "first_fail": "2026-11-14",
+  "last_check": "2026-11-30",
+  "last_fail": "2026-11-30",
+  "quarantined": "2026-11-14"
+ },
+ "europe/HWG.L": {
+  "fail_days": 4,
+  "first_fail": "2026-12-03",
+  "last_check": "2026-12-08",
+  "last_fail": "2026-12-08",
+  "quarantined": null
+ },
+ "europe/INPST.AS": {
+  "fail_days": 6,
+  "first_fail": "2026-11-14",
+  "last_check": "2026-12-08",
+  "last_fail": "2026-12-08",
+  "quarantined": "2026-11-24"
+ },
+ "europe/PINE.L": {
+  "fail_days": 2,
+  "first_fail": "2026-11-14",
+  "last_check": "2026-11-30",
+  "last_fail": "2026-11-30",
+  "quarantined": "2026-11-14"
+ },
+ "europe/SDR.L": {
+  "fail_days": 2,
+  "first_fail": "2026-11-14",
+  "last_check": "2026-11-30",
+  "last_fail": "2026-11-30",
+  "quarantined": "2026-11-14"
+ },
+ "europe/SNR.L": {
+  "fail_days": 2,
+  "first_fail": "2026-11-14",
+  "last_check": "2026-11-30",
+  "last_fail": "2026-11-30",
+  "quarantined": "2026-11-14"
+ },
+ "poland/LES.WA": {
+  "fail_days": 3,
+  "first_fail": "2026-12-05",
+  "last_check": "2026-12-08",
+  "last_fail": "2026-12-08",
+  "quarantined": null
+ },
+ "poland/PRTP.WA": {
+  "fail_days": 2,
+  "first_fail": "2026-11-14",
+  "last_check": "2026-11-30",
+  "last_fail": "2026-11-30",
+  "quarantined": "2026-11-14"
+ },
+ "sp500/ACA": {
+  "fail_days": 6,
+  "first_fail": "2026-11-14",
+  "last_check": "2026-12-08",
+  "last_fail": "2026-12-08",
+  "quarantined": "2026-11-24"
+ },
+ "sp500/BLFS": {
+  "fail_days": 2,
+  "first_fail": "2026-11-14",
+  "last_check": "2026-11-30",
+  "last_fail": "2026-11-30",
+  "quarantined": "2026-11-14"
+ },
+ "sp500/INDV": {
+  "fail_days": 5,
+  "first_fail": "2026-11-24",
+  "last_check": "2026-11-30",
+  "last_fail": "2026-11-30",
+  "quarantined": "2026-11-30"
+ },
+ "sp500/ITGR": {
+  "fail_days": 1,
+  "first_fail": "2026-12-08",
+  "last_check": "2026-12-08",
+  "last_fail": "2026-12-08",
+  "quarantined": null
+ },
+ "sp500/KVUE": {
+  "fail_days": 5,
+  "first_fail": "2026-11-24",
+  "last_check": "2026-11-30",
+  "last_fail": "2026-11-30",
+  "quarantined": "2026-11-30"
+ },
+ "sp500/LXP": {
+  "fail_days": 5,
+  "first_fail": "2026-11-24",
+  "last_check": "2026-11-30",
+  "last_fail": "2026-11-30",
+  "quarantined": "2026-11-30"
+ },
+ "sp500/NWE": {
+  "fail_days": 1,
+  "first_fail": "2026-12-08",
+  "last_check": "2026-12-08",
+  "last_fail": "2026-12-08",
+  "quarantined": null
+ },
+ "sp500/PCRX": {
+  "fail_days": 1,
+  "first_fail": "2026-12-08",
+  "last_check": "2026-12-08",
+  "last_fail": "2026-12-08",
+  "quarantined": null
+ },
+ "sp500/PSKY": {
+  "fail_days": 6,
+  "first_fail": "2026-11-14",
+  "last_check": "2026-12-08",
+  "last_fail": "2026-12-08",
+  "quarantined": "2026-11-24"
+ },
+ "sp500/QRVO": {
+  "fail_days": 2,
+  "first_fail": "2026-11-14",
+  "last_check": "2026-11-30",
+  "last_fail": "2026-11-30",
+  "quarantined": "2026-11-14"
+ },
+ "sp500/RAMP": {
+  "fail_days": 5,
+  "first_fail": "2026-11-24",
+  "last_check": "2026-11-30",
+  "last_fail": "2026-11-30",
+  "quarantined": "2026-11-30"
+ },
+ "sp500/ROKU": {
+  "fail_days": 5,
+  "first_fail": "2026-11-30",
+  "last_check": "2026-12-06",
+  "last_fail": "2026-12-06",
+  "quarantined": "2026-12-06"
+ },
+ "sp500/WBD": {
+  "fail_days": 2,
+  "first_fail": "2026-11-14",
+  "last_check": "2026-11-30",
+  "last_fail": "2026-11-30",
+  "quarantined": "2026-11-14"
+ }
+}
