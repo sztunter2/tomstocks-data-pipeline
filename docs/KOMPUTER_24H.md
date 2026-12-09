@@ -6,6 +6,7 @@ Skrypt `scripts/run_all.bat auto` robi całość (8 kroków) bez pauz. Wystarczy
 Dalsze poradniki:
 - [POBIERANIE_OD_ZERA.md](POBIERANIE_OD_ZERA.md): jak pobrać wszystkie dane na pustym komputerze,
 - [AUTOSTART_CODZIENNIE.md](AUTOSTART_CODZIENNIE.md): jak ustawić codzienne uruchamianie.
+- [DODAWANIE_TICKEROW.md](DODAWANIE_TICKEROW.md): jak dodać nowe tickery.
 
 ## 1. Jednorazowa instalacja (Windows)
 
