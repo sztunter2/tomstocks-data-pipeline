@@ -3,11 +3,15 @@
 Cel: komputer sam pobiera dane, liczy sygnały i wysyła je do repo `sztunter2/tlustes`, bez Twojego udziału.
 Skrypt `scripts/run_all.bat auto` robi całość (8 kroków) bez pauz. Wystarczy, że ktoś go uruchomi o stałej porze.
 
+Dalsze poradniki:
+- [POBIERANIE_OD_ZERA.md](POBIERANIE_OD_ZERA.md): jak pobrać wszystkie dane na pustym komputerze,
+- [AUTOSTART_CODZIENNIE.md](AUTOSTART_CODZIENNIE.md): jak ustawić codzienne uruchamianie.
+
 ## 1. Jednorazowa instalacja (Windows)
 
 1. **Python 3.13** z python.org. Przy instalacji zaznacz „Add python.exe to PATH”.
 2. **Git** z git-scm.com.
-3. **Repo z kodem** (po utworzeniu publicznego repo wstaw jego adres):
+3. **Repo z kodem** (publiczne):
    ```
    git clone https://github.com/sztunter2/tomstocks-data-pipeline.git C:\data-pipeline
    cd C:\data-pipeline
